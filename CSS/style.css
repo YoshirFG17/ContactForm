@@ -1,0 +1,49 @@
+body{
+    font-family: 'Times New Roman', Times, serif;
+    background-color: white;
+}
+.conteiner{
+    width: 500px;
+    margin: 0 auto;
+    background-color: skyblue;
+    padding: 20px;
+    border-radius: 10px;
+    border: black solid 2px;
+}
+.text{
+    display:grid;
+
+}
+textarea{
+    text-align:start;
+    width: 90%;
+    height: 100px; 
+    border: black solid 1px;
+    align-content: start;
+}
+.check input{
+    display: inline;
+    width: 10px;
+    height: 10px;
+}
+.politic input{
+    display: inline;
+    
+}   
+
+.mensaje input{
+    width: 90%;
+    height:120px;
+}
+.caja{
+    display: grid;
+    width: 90%;
+    height: 150px;
+}
+.marca{
+    display: grid;
+    width: 90%;
+    height: 50px;
+    text-align: end;
+    margin: 10px;
+}
